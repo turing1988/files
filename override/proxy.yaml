@@ -82,7 +82,7 @@ geodata-mode: true
 proxy-groups:
   - name: PROXY
     type: url-test
-    tolerance: 5
+    tolerance: 3
     interval: 600
     lazy: true
     include-all: true
@@ -91,7 +91,7 @@ proxy-groups:
     filter: ^(?!.*(?:([：:，]|流量|套餐|到期|重置|Traffic|Expire|订阅|过滤|不代理|剩余|官网|电报))).*$
   - name: ASIA
     type: url-test
-    tolerance: 5
+    tolerance: 3
     lazy: true
     include-all: true
     filter: (?i)日本|JP|Japan|新加坡|Singapore|SGP|狮城|马来|Malaysia|韩国|Korea|印度|India|东京|大阪|北海道
@@ -105,21 +105,21 @@ proxy-groups:
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png
   - name: CHINA
     type: url-test
-    tolerance: 5
+    tolerance: 3
     lazy: true
     include-all: true
     filter: (?i)HK|香港|Hong.?Kong|台湾|TW|Tai.?Wan
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png
   - name: TW
     type: url-test
-    tolerance: 5
+    tolerance: 3
     lazy: true
     include-all: true
     filter: (?i)台湾|TW|Tai.?Wan
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png
   - name: HKG
     type: url-test
-    tolerance: 5
+    tolerance: 3
     lazy: true
     include-all: true
     filter: (?i)香港|HK|Hong.?Kong
@@ -145,6 +145,13 @@ proxy-groups:
     include-all: true
     filter: (?i)新加坡|Singapore|SGP|狮城
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Singapore.png
+  - name: NZ
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: (?i)新西兰|New.*Zealand
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/New_Zealand.png
   - name: USA
     type: url-test
     tolerance: 5
