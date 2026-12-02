@@ -22,6 +22,7 @@ dns:
     '+.skyvpn.bond': 1.1.1.1
     '+.baidu.com': 180.76.76.76
     '+.baidu-int.com': 10.21.155.22
+    '+.xyz': 1.1.1.1
     "+.haitunt.org": "https://dns.cloudflare.com/dns-query"
     "+.google.com": "https://dns.cloudflare.com/dns-query"
     "+.googleapis.com": "https://dns.cloudflare.com/dns-query"
@@ -45,6 +46,7 @@ dns:
     - 180.76.76.76
     - 119.29.29.29
   proxy-server-nameserver:
+    - 1.1.1.1
     - 1.2.4.8
     - https://dns.alidns.com/dns-query
     - https://dns.cloudflare.com/dns-query
