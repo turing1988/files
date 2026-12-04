@@ -304,19 +304,20 @@ rules:
   - RULE-SET,asia,ASIA
   - RULE-SET,china,HKG
   - RULE-SET,my_proxy,PROXY
-  - GEOSITE,github,HKG
   - GEOSITE,okx,HKG
-  - GEOSITE,bybit,KR
+  - GEOSITE,bybit,TW
   - GEOSITE,kraken,USA
   - GEOSITE,binance,JP
-  - RULE-SET,appleflow-pcc,USA
-  - RULE-SET,appleflow-ai-ext,USA
+  - GEOSITE,discord,JP
+  - GEOSITE,github,HKG
+  - RULE-SET,broker,HKG
   - RULE-SET,telegram,JP
   - RULE-SET,spotify,SGP
-  - RULE-SET,broker,HKG
-  - RULE-SET,youtube,HKG
-  - RULE-SET,netflix,USA
   - RULE-SET,google,SGP
+  - RULE-SET,youtube,SGP
+  - RULE-SET,netflix,USA
+  - RULE-SET,appleflow-pcc,USA
+  - RULE-SET,appleflow-ai-ext,USA
   - GEOSITE,category-ai-!cn,SGP
   - GEOSITE,category-porn,JP
   - GEOSITE,category-cryptocurrency,ASIA
