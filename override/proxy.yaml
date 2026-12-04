@@ -111,7 +111,7 @@ proxy-groups:
     tolerance: 3
     lazy: true
     include-all: true
-    filter: (?i)日本|JP|Japan|新加坡|Singapore|SGP|狮城|马来|Malaysia|韩国|Korea|印度|India|东京|大阪|北海道|迪拜|印尼|越南
+    filter: (?i)日本|JP|Japan|新加坡|Singapore|狮城|马来|Malaysia|韩国|Korea|印度|India|东京|大阪|北海道|迪拜|印尼|越南
     icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Asia_Map.png
   - name: EURO
     type: url-test
@@ -134,13 +134,6 @@ proxy-groups:
     include-all: true
     filter: (?i)尼日利亚
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Central_African_Republic.png
-  - name: CHINA
-    type: url-test
-    tolerance: 3
-    lazy: true
-    include-all: true
-    filter: (?i)HK|香港|Hong.?Kong|台湾|TW|Tai.?Wan
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png
   - name: TW
     type: url-test
     tolerance: 3
@@ -190,13 +183,6 @@ proxy-groups:
     include-all: true
     filter: (?i)美国|US|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
-  - name: AI
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)(\bUS\b|美国.*(?:aws|AI|GPT)|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州)
-    icon: https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@master/icon/openai.png
 rule-providers:
   appleflow-siri-direct:
     type: http
@@ -313,25 +299,25 @@ rules:
   - RULE-SET,private,DIRECT
   - RULE-SET,my_direct,DIRECT
   - RULE-SET,ads,REJECT
+  - RULE-SET,usa,USA
+  - RULE-SET,euro,EURO
+  - RULE-SET,asia,ASIA
+  - RULE-SET,china,HKG
+  - RULE-SET,my_proxy,PROXY
   - GEOSITE,github,HKG
   - GEOSITE,okx,HKG
   - GEOSITE,bybit,KR
   - GEOSITE,kraken,USA
   - GEOSITE,binance,JP
-  - RULE-SET,usa,USA
   - RULE-SET,appleflow-pcc,USA
   - RULE-SET,appleflow-ai-ext,USA
-  - RULE-SET,euro,EURO
-  - RULE-SET,asia,ASIA
-  - RULE-SET,china,CHINA
-  - RULE-SET,my_proxy,PROXY
   - RULE-SET,telegram,JP
   - RULE-SET,spotify,SGP
   - RULE-SET,broker,HKG
-  - RULE-SET,youtube,CHINA
-  - RULE-SET,netflix,AI
-  - RULE-SET,google,AI
-  - GEOSITE,category-ai-!cn,AI
+  - RULE-SET,youtube,HKG
+  - RULE-SET,netflix,USA
+  - RULE-SET,google,SGP
+  - GEOSITE,category-ai-!cn,SGP
   - GEOSITE,category-porn,JP
   - GEOSITE,category-cryptocurrency,ASIA
   - RULE-SET,gfw,PROXY,no-resolve
