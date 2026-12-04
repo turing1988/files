@@ -21,7 +21,7 @@ dns:
   nameserver-policy:
     '+.baidu.com': 180.76.76.76
     '+.baidu-int.com': 10.21.155.22
-    '+.xyz': "https://dns.cloudflare.com/dns-query"
+    '+.sadvac.908970.xyz': "https://dns.cloudflare.com/dns-query"
     '+.skyvpn.bond': "https://dns.cloudflare.com/dns-query"
     "+.haitunt.org": "https://dns.cloudflare.com/dns-query"
     "+.google.com": "https://dns.cloudflare.com/dns-query"
@@ -49,11 +49,11 @@ dns:
     - 1.1.1.1
     - https://dns.cloudflare.com/dns-query
   fake-ip-filter:
-    - "+.xyz"
     - "*.lan"
     - "*.local"
     - "*.localhost"
     - "*.test"
+    - "+.sadvac.908970.xyz"
     - "localhost.ptlogin2.qq.com"
     - 'cf.komect.net'
     - '*.komect.net'
