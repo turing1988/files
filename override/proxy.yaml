@@ -211,12 +211,12 @@ rule-providers:
     format: text
     behavior: classical
     url: https://raw.githubusercontent.com/turing1988/files/main/classical_text/proxy.list
-  china:
+  hkg:
     type: http
     interval: 21600
     format: text
     behavior: classical
-    url: https://raw.githubusercontent.com/turing1988/files/main/classical_text/china.list
+    url: https://raw.githubusercontent.com/turing1988/files/main/classical_text/hkg.list
   asia:
     type: http
     interval: 21600
@@ -302,7 +302,7 @@ rules:
   - RULE-SET,usa,USA
   - RULE-SET,euro,EURO
   - RULE-SET,asia,ASIA
-  - RULE-SET,china,HKG
+  - RULE-SET,hkg,HKG
   - RULE-SET,my_proxy,PROXY
   - GEOSITE,okx,HKG
   - GEOSITE,bybit,TW
