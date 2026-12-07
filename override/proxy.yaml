@@ -53,7 +53,6 @@ dns:
     - "*.local"
     - "*.localhost"
     - "*.test"
-    - "+.sadvac.908970.xyz"
     - "localhost.ptlogin2.qq.com"
     - 'cf.komect.net'
     - '*.komect.net'
@@ -120,6 +119,13 @@ proxy-groups:
     include-all: true
     filter: (?i)英国|UK|土耳|Turkey|阿根|Argentina|德国|荷兰|俄罗斯|保加利亚|巴黎|西班牙|法兰克福|意大利|瑞士|瑞典|比利时
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png
+  - name: USA
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: (?i)美国|US|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
   - name: OC
     type: url-test
     tolerance: 5
@@ -134,13 +140,6 @@ proxy-groups:
     include-all: true
     filter: (?i)尼日利亚
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Central_African_Republic.png
-  - name: TW
-    type: url-test
-    tolerance: 3
-    lazy: true
-    include-all: true
-    filter: (?i)台湾|TW|Tai.?Wan
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png
   - name: HKG
     type: url-test
     tolerance: 3
@@ -148,6 +147,13 @@ proxy-groups:
     include-all: true
     filter: (?i)香港|HK|Hong.?Kong
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hong_Kong.png
+  - name: TW
+    type: url-test
+    tolerance: 3
+    lazy: true
+    include-all: true
+    filter: (?i)台湾|TW|Tai.?Wan
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png
   - name: JP
     type: url-test
     tolerance: 5
@@ -176,13 +182,6 @@ proxy-groups:
     include-all: true
     filter: (?i)新西兰|New.*Zealand
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/New_Zealand.png
-  - name: USA
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)美国|US|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
 rule-providers:
   appleflow-siri-direct:
     type: http
