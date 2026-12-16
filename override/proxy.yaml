@@ -306,6 +306,7 @@ rules:
   - RULE-SET,my_proxy,PROXY
   - GEOSITE,okx,HKG
   - GEOSITE,bybit,TW
+  - GEOSITE,openai,USA
   - GEOSITE,kraken,USA
   - GEOSITE,binance,JP
   - GEOSITE,discord,JP
