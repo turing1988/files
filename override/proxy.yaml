@@ -8,6 +8,9 @@ ipv6: true
 allow-lan: true
 mixed-port: 7890
 log-level: warning
+tun:
+  loopback-address:
+    - 10.7.0.1
 dns:
   ipv6: true
   enable: true
@@ -112,34 +115,6 @@ proxy-groups:
     include-all: true
     filter: (?i)日本|JP|Japan|新加坡|Singapore|狮城|马来|Malaysia|韩国|Korea|印度|India|东京|大阪|北海道|迪拜|印尼|越南
     icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Asia_Map.png
-  - name: EURO
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)英国|UK|土耳|Turkey|阿根|Argentina|德国|荷兰|俄罗斯|保加利亚|巴黎|西班牙|法兰克福|意大利|瑞士|瑞典|比利时
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png
-  - name: USA
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)美国|US|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
-  - name: OC
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)新西兰|澳大利亚|澳洲
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Australia.png
-  - name: AFR
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)尼日利亚
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Central_African_Republic.png
   - name: HKG
     type: url-test
     tolerance: 3
@@ -147,6 +122,21 @@ proxy-groups:
     include-all: true
     filter: (?i)香港|HK|Hong.?Kong
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hong_Kong.png
+  - name: USA
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: (?i)美国|US|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
+  - name: SGP
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: (?i)新加坡|Singapore|SGP|狮城
+    exclude-filter: (?i)feiniao$
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Singapore.png
   - name: TW
     type: url-test
     tolerance: 3
@@ -168,14 +158,27 @@ proxy-groups:
     icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Korea.png
     include-all: true
     filter: (?i)韩国|首尔|Seoul|Korea|\bKR\b
-  - name: SGP
+  - name: EURO
     type: url-test
     tolerance: 5
     lazy: true
     include-all: true
-    filter: (?i)新加坡|Singapore|SGP|狮城
-    exclude-filter: (?i)feiniao$
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Singapore.png
+    filter: (?i)英国|UK|土耳|Turkey|阿根|Argentina|德国|荷兰|俄罗斯|保加利亚|巴黎|西班牙|法兰克福|意大利|瑞士|瑞典|比利时
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png
+  - name: OC
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: (?i)新西兰|澳大利亚|澳洲
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Australia.png
+  - name: AFR
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: (?i)尼日利亚
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Central_African_Republic.png
   - name: NZ
     type: url-test
     tolerance: 5
