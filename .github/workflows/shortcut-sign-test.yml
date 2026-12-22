@@ -1,0 +1,25 @@
+name: Test Apple Shortcuts signing
+on:
+  push:
+    branches: ['test/shortcut-sign-20261223']
+    paths: ['.github/workflows/shortcut-sign-test.yml']
+permissions: {}
+jobs:
+  sign:
+    runs-on: macos-15
+    timeout-minutes: 4
+    steps:
+      - name: Sign an empty workflow for sharing
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP"
+          sw_vers
+          python3 - <<'PY'
+          import plistlib
+          with open("Blank.shortcut", "wb") as f:
+              plistlib.dump(dict(WFWorkflowActions=[], WFWorkflowName="Blank", WFWorkflowTypes=[], WFWorkflowImportQuestions=[], WFWorkflowIcon=dict(WFWorkflowIconGlyphNumber=61440, WFWorkflowIconStartColor=4282601983)), f, fmt=plistlib.FMT_BINARY)
+          PY
+          shortcuts sign --mode anyone --input Blank.shortcut --output Signed.shortcut
+          test -s Signed.shortcut
+          test "$(head -c 4 Signed.shortcut)" = AEA1
+          echo "Signed container created"
