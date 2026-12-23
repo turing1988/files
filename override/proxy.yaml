@@ -329,6 +329,8 @@ rules:
   - DOMAIN-SUFFIX,vercel.app,DIRECT
   - DOMAIN-SUFFIX,ai.meta.com,SGP
   - DOMAIN-SUFFIX,aidemos.meta.com,SGP
+  - DOMAIN-SUFFIX,metaaivm.com,SGP
+  - DOMAIN-SUFFIX,recaptcha.net,SGP
   - AND,((DOMAIN-SUFFIX,oaistatic.com),(NETWORK,UDP),(DST-PORT,443)),REJECT
   - DOMAIN-SUFFIX,famelack.com,PROXY
   - DOMAIN-SUFFIX,clash.md,PROXY
