@@ -94,6 +94,12 @@ dns:
     - "+.apple-relay.cloudflare.com"
     - "+.apple-relay.fastly-edge.com"
     - "+.apple-relay.akamaized.net"
+    - 'xbox.*.microsoft.com'
+    - '*.xboxlive.com'
+    - '*.battlenet.com.cn'
+    - '*.battlenet.com'
+    - '*.blzstatic.cn'
+    - '*.battle.net'
   follow-rule: true
 experimental:
   ignore-resolve-fail: true
@@ -129,6 +135,13 @@ proxy-groups:
     include-all: true
     filter: (?i)美国|US|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
+  - name: UK
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: "(?i)英国|英國|\U0001F1EC\U0001F1E7|United.?Kingdom|Great.?Britain|伦敦|倫敦|London|曼彻斯特|Manchester|(?:^|[^a-z])(?:UK|GB)(?:[^a-z]|$)"
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Kingdom.png
   - name: SGP
     type: url-test
     tolerance: 5
@@ -187,6 +200,24 @@ proxy-groups:
     filter: (?i)新西兰|New.*Zealand
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/New_Zealand.png
 rule-providers:
+  jp:
+    type: http
+    interval: 21600
+    format: text
+    behavior: classical
+    url: https://raw.githubusercontent.com/turing1988/files/main/classical_text/jp.list
+  tiktok:
+    type: http
+    interval: 86400
+    format: text
+    behavior: classical
+    url: https://raw.githubusercontent.com/Semporia/TikTok-Unlock/master/Surge/TikTok.list
+  substore:
+    type: http
+    interval: 86400
+    format: text
+    behavior: classical
+    url: https://raw.githubusercontent.com/getsomecat/GetSomeCats/Surge/rule/substore.list
   appleflow-siri-direct:
     type: http
     behavior: classical
@@ -197,11 +228,6 @@ rule-providers:
     behavior: classical
     interval: 86400
     url: https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/clash/Apple-PCC.yaml
-  appleflow-ai-ext:
-    type: http
-    behavior: classical
-    interval: 86400
-    url: https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/clash/Apple-AI-Ext.yaml
   my_direct:
     type: http
     interval: 21600
@@ -273,6 +299,12 @@ rule-providers:
     format: text
     behavior: classical
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.list
+  twitter:
+    type: http
+    interval: 86400
+    format: text
+    behavior: classical
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.list
   telegram:
     type: http
     interval: 86400
@@ -298,18 +330,30 @@ rule-providers:
     behavior: classical
     url: https://direct.sleepstars.de/geosite/gfw
 rules:
+  - AND,((DOMAIN-SUFFIX,oaistatic.com),(NETWORK,UDP),(DST-PORT,443)),REJECT
+  - DOMAIN-SUFFIX,famelack.com,PROXY
+  - DOMAIN-SUFFIX,clash.md,PROXY
+  - DOMAIN-SUFFIX,sadvac.908970.xyz,PROXY
+  - DOMAIN-SUFFIX,mywebcamroom.com,REJECT
+  - DOMAIN-SUFFIX,cloudflare.com,HKG
+  - DOMAIN-SUFFIX,xhamster.com,KR
   - RULE-SET,appleflow-siri-direct,DIRECT
   - RULE-SET,private,DIRECT
   - RULE-SET,my_direct,DIRECT
   - RULE-SET,ads,REJECT
+  - RULE-SET,twitter,SGP
+  - RULE-SET,jp,JP
   - RULE-SET,usa,USA
+  - RULE-SET,appleflow-pcc,USA
   - RULE-SET,euro,EURO
   - RULE-SET,asia,ASIA
   - RULE-SET,hkg,HKG
   - RULE-SET,my_proxy,PROXY
+  - RULE-SET,tiktok,USA
+  - RULE-SET,substore,PROXY
   - GEOSITE,okx,HKG
   - GEOSITE,bybit,TW
-  - GEOSITE,openai,USA
+  - GEOSITE,openai,SGP
   - GEOSITE,kraken,USA
   - GEOSITE,binance,JP
   - GEOSITE,discord,JP
@@ -320,13 +364,13 @@ rules:
   - RULE-SET,google,SGP
   - RULE-SET,youtube,SGP
   - RULE-SET,netflix,USA
-  - RULE-SET,appleflow-pcc,USA
-  - RULE-SET,appleflow-ai-ext,USA
   - GEOSITE,category-ai-!cn,SGP
   - GEOSITE,category-porn,JP
   - GEOSITE,category-cryptocurrency,ASIA
   - RULE-SET,gfw,PROXY,no-resolve
   - RULE-SET,proxy,PROXY
+  - GEOIP,GB,EURO,no-resolve
+  - GEOIP,FR,EURO,no-resolve
   - GEOIP,JP,JP,no-resolve
   - GEOIP,CN,DIRECT,no-resolve
   - MATCH,DIRECT
