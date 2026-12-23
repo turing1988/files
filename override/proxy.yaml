@@ -212,12 +212,6 @@ rule-providers:
     format: text
     behavior: classical
     url: https://raw.githubusercontent.com/Semporia/TikTok-Unlock/master/Surge/TikTok.list
-  substore:
-    type: http
-    interval: 86400
-    format: text
-    behavior: classical
-    url: https://raw.githubusercontent.com/getsomecat/GetSomeCats/Surge/rule/substore.list
   appleflow-siri-direct:
     type: http
     behavior: classical
@@ -330,6 +324,9 @@ rule-providers:
     behavior: classical
     url: https://direct.sleepstars.de/geosite/gfw
 rules:
+  - DOMAIN,sub.store,PROXY
+  - DOMAIN,sub-store.vercel.app,PROXY
+  - DOMAIN-SUFFIX,vercel.app,DIRECT
   - AND,((DOMAIN-SUFFIX,oaistatic.com),(NETWORK,UDP),(DST-PORT,443)),REJECT
   - DOMAIN-SUFFIX,famelack.com,PROXY
   - DOMAIN-SUFFIX,clash.md,PROXY
@@ -350,7 +347,6 @@ rules:
   - RULE-SET,hkg,HKG
   - RULE-SET,my_proxy,PROXY
   - RULE-SET,tiktok,USA
-  - RULE-SET,substore,PROXY
   - GEOSITE,okx,HKG
   - GEOSITE,bybit,TW
   - GEOSITE,openai,SGP
