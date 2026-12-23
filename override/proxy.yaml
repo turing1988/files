@@ -119,7 +119,7 @@ proxy-groups:
     tolerance: 3
     lazy: true
     include-all: true
-    filter: (?i)日本|JP|Japan|新加坡|Singapore|狮城|马来|Malaysia|韩国|Korea|印度|India|东京|大阪|北海道|迪拜|印尼|越南
+    filter: (?i)日本|JP|Japan|新加坡|Singapore|狮城|马来|Malaysia|韩国|Korea|印度|India|东京|大阪|北海道|迪拜|印尼|越南|泰国|Thailand|曼谷|Bangkok|(?:^|[^a-z])TH(?:[^a-z]|$)
     icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Asia_Map.png
   - name: HKG
     type: url-test
@@ -133,7 +133,7 @@ proxy-groups:
     tolerance: 5
     lazy: true
     include-all: true
-    filter: (?i)美国|US|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
+    filter: (?i)美国|(?:^|[^a-z])USA?(?:[^a-z]|$)|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
   - name: UK
     type: url-test
@@ -176,7 +176,7 @@ proxy-groups:
     tolerance: 5
     lazy: true
     include-all: true
-    filter: (?i)英国|UK|土耳|Turkey|阿根|Argentina|德国|荷兰|俄罗斯|保加利亚|巴黎|西班牙|法兰克福|意大利|瑞士|瑞典|比利时
+    filter: (?i)英国|(?:^|[^a-z])(?:UK|GB)(?:[^a-z]|$)|土耳|Turkey|阿根|Argentina|德国|荷兰|俄罗斯|保加利亚|巴黎|西班牙|法兰克福|意大利|瑞士|瑞典|比利时|法国|France|Paris|United.?Kingdom|Great.?Britain|Germany|Netherlands|Russia|Bulgaria|Spain|Frankfurt|Italy|Switzerland|Sweden|Belgium
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png
   - name: OC
     type: url-test
