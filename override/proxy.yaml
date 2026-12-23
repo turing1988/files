@@ -332,7 +332,7 @@ rules:
   - DOMAIN-SUFFIX,clash.md,PROXY
   - DOMAIN-SUFFIX,sadvac.908970.xyz,PROXY
   - DOMAIN-SUFFIX,mywebcamroom.com,REJECT
-  - DOMAIN-SUFFIX,cloudflare.com,HKG
+  - DOMAIN,cdnjs.cloudflare.com,HKG
   - DOMAIN-SUFFIX,xhamster.com,KR
   - RULE-SET,appleflow-siri-direct,DIRECT
   - RULE-SET,private,DIRECT
