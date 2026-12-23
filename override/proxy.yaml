@@ -11,6 +11,9 @@ log-level: warning
 tun:
   loopback-address:
     - 10.7.0.1
+hosts:
+  ip6-localhost: '::1'
+  ip6-loopback: '::1'
 dns:
   ipv6: true
   enable: true
@@ -42,6 +45,13 @@ dns:
     "+.openai.com": "https://dns.cloudflare.com/dns-query"
     "+.chatgpt.com": "https://dns.cloudflare.com/dns-query"
     "+.anthropic.com": "https://dns.cloudflare.com/dns-query"
+    'dns.alidns.com': 223.5.5.5
+    '_hotspot_.m2m': system
+    'router.asus.com': system
+    'hotspot.cslwifi.com': system
+    'amplifi.lan': system
+    '*.lan': system
+    'routerlogin.net': system
   nameserver:
     - system
     - 1.2.4.8
@@ -52,50 +62,47 @@ dns:
     - 1.1.1.1
     - https://dns.cloudflare.com/dns-query
   fake-ip-filter:
-    - "*.lan"
-    - "*.local"
-    - "*.localhost"
-    - "*.test"
-    - "localhost.ptlogin2.qq.com"
-    - 'cf.komect.net'
+    - '*.lan'
+    - '*.local'
+    - '*.localhost'
+    - '*.test'
+    - 'localhost.ptlogin2.qq.com'
     - '*.komect.net'
-    - 'ihr.hq.mogu'
     - '*.hq.mogu'
-    - "+.stun.*.*"
-    - "+.stun.*.*.*"
-    - "+.stun.*.*.*.*"
-    - "lens.l.google.com"
-    - "*.srv.nintendo.net"
-    - "+.stun.playstation.net"
-    - "xbox.*.*.microsoft.com"
-    - "*.*.xboxlive.com"
-    - "+.msftncsi.com"
-    - "+.msftconnecttest.com"
-    - "+.sub.store"
-    - "+.sub-store.vercel.app"
-    - "+.baidu.com"
-    - "+.baidu-int.com"
-    - "+.bcebos.com"
-    - "guzzoni.apple.com"
-    - "+.guzzoni.apple.com"
-    - "+.siri.apple.com"
-    - "dejavu.apple.com"
-    - "sequoia.apple.com"
-    - "+.smoot.apple.com"
-    - "+.push.apple.com"
-    - "gspe1-ssl.ls.apple.com"
-    - "+.issuer.apple.com"
-    - "+.ropes.apple.com"
-    - "mask-api.icloud.com"
-    - "mask.icloud.com"
-    - "mask-h2.icloud.com"
-    - "+.app.apple.com"
-    - "+.apple-relay.apple.com"
-    - "+.apple-relay.cloudflare.com"
-    - "+.apple-relay.fastly-edge.com"
-    - "+.apple-relay.akamaized.net"
+    - '+.stun.*.*'
+    - '+.stun.*.*.*'
+    - '+.stun.*.*.*.*'
+    - 'lens.l.google.com'
+    - '*.srv.nintendo.net'
+    - '+.stun.playstation.net'
     - 'xbox.*.microsoft.com'
+    - 'xbox.*.*.microsoft.com'
     - '*.xboxlive.com'
+    - '*.*.xboxlive.com'
+    - '+.msftncsi.com'
+    - '+.msftconnecttest.com'
+    - '+.sub.store'
+    - '+.sub-store.vercel.app'
+    - '+.baidu.com'
+    - '+.baidu-int.com'
+    - '+.bcebos.com'
+    - '+.guzzoni.apple.com'
+    - '+.siri.apple.com'
+    - 'dejavu.apple.com'
+    - 'sequoia.apple.com'
+    - '+.smoot.apple.com'
+    - '+.push.apple.com'
+    - 'gspe1-ssl.ls.apple.com'
+    - '+.issuer.apple.com'
+    - '+.ropes.apple.com'
+    - 'mask-api.icloud.com'
+    - 'mask.icloud.com'
+    - 'mask-h2.icloud.com'
+    - '+.app.apple.com'
+    - '+.apple-relay.apple.com'
+    - '+.apple-relay.cloudflare.com'
+    - '+.apple-relay.fastly-edge.com'
+    - '+.apple-relay.akamaized.net'
     - '*.battlenet.com.cn'
     - '*.battlenet.com'
     - '*.blzstatic.cn'
@@ -336,7 +343,6 @@ rules:
   - DOMAIN-SUFFIX,clash.md,PROXY
   - DOMAIN-SUFFIX,sadvac.908970.xyz,PROXY
   - DOMAIN-SUFFIX,mywebcamroom.com,REJECT
-  - DOMAIN,cdnjs.cloudflare.com,HKG
   - DOMAIN-SUFFIX,xhamster.com,KR
   - RULE-SET,appleflow-siri-direct,DIRECT
   - RULE-SET,private,DIRECT
@@ -372,51 +378,130 @@ rules:
   - GEOIP,GB,EURO,no-resolve
   - GEOIP,FR,EURO,no-resolve
   - GEOIP,JP,JP,no-resolve
-  - GEOIP,CN,DIRECT,no-resolve
   - MATCH,DIRECT
 http:
   url-rewrite:
-    - ^https?://(www\.)?codesoftchina\.com/ https://www.teklynx.com/ 302
-    - ^https?://(www\.)?coreldrawchina\.com/ https://www.coreldraw.com/cn/ 302
-    - ^https?://(www\.)?crossoverchina\.com/ https://www.codeweavers.com/ 302
-    - ^https?://(www\.)?easyrecoverychina\.com/ https://www.ontrack.com/ 302
-    - ^https?://(www\.)?ediuschina\.com/ https://www.grassvalley.com/ 302
-    - ^https?://(www\.)?flstudiochina\.com/ https://www.image-line.com/flstudio/ 302
-    - ^https?://(www\.)?formysql\.com/ https://www.navicat.com.cn 302
-    - ^https?://(www\.)?guitarpro\.cc/ https://www.guitar-pro.com/ 302
-    - ^https?://(www\.)?huishenghuiying\.com\.cn/ https://www.corel.com/cn/ 302
-    - ^https?://(www\.)?iconworkshop\.cn/ https://www.axialis.com/iconworkshop/ 302
-    - ^https?://(www\.)?imindmap\.cc/ https://imindmap.com/zh-cn/ 302
-    - ^https?://(www\.)?jihehuaban\.com\.cn/ https://sketch.io/ 302
-    - ^https?://(www\.)?keyshot\.cc/ https://www.keyshot.com/ 302
-    - ^https?://(www\.)?mathtype\.cn/ http://www.dessci.com/en/products/mathtype/ 302
-    - ^https?://(www\.)?mindmanager\.cc/ https://www.mindjet.com/ 302
-    - ^https?://(www\.)?mindmapper\.cc/ https://mindmapper.com 302
-    - ^https?://(www\.)?mycleanmymac\.com/ https://macpaw.com/cleanmymac 302
-    - ^https?://(www\.)?nicelabel\.cc/ https://www.nicelabel.com/ 302
-    - ^https?://(www\.)?ntfsformac\.cc/ https://www.tuxera.com/products/tuxera-ntfs-for-mac-cn/ 302
-    - ^https?://(www\.)?ntfsformac\.cn/ https://www.paragon-software.com/ufsdhome/zh/ntfs-mac/ 302
-    - ^https?://(www\.)?overturechina\.com/ https://sonicscores.com/overture/ 302
-    - ^https?://(www\.)?passwordrecovery\.cn/ https://cn.elcomsoft.com/aopr.html 302
-    - ^^https?://(www\.)?pdfexpert\.cc/ https://pdfexpert.com/zh 302
-    - ^https?://(www\.)?ultraiso\.net/ https://cn.ezbsystems.com/ultraiso/ 302
-    - ^https?://(www\.)?vegaschina\.cn/ https://www.vegas.com/ 302
-    - ^https?://(www\.)?xmindchina\.net/ https://www.xmind.cn/ 302
-    - ^https?://(www\.)?xshellcn\.com/ https://www.netsarang.com/products/xsh_overview.html 302
-    - ^https?://(www\.)?yuanchengxiezuo\.com/ https://www.teamviewer.com/zhcn/ 302
-    - ^https?://(www\.)?zbrushcn\.com/ http://pixologic.com/ 302
-    - ^https://aweme-eagle(.*)\.snssdk\.com/aweme/v2/ https://aweme-eagle$1.snssdk.com/aweme/v1/ 302
+    - ^https?://(?:www\.)?(?:g|google)\.cn(?:/|$) https://www.google.com/ 302
+    - ^https?://(?:www\.)?abbyychina\.com/ http://www.abbyy.cn/ 302
+    - ^https?://(?:www\.)?bartender\.cc/ https://cn.seagullscientific.com 302
+    - ^https?://(?:www\.)?betterzip\.net/ https://macitbetter.com/ 302
+    - ^https?://(?:www\.)?beyondcompare\.cc/ https://www.scootersoftware.com/ 302
+    - ^https?://(?:www\.)?bingdianhuanyuan\.cn/ http://www.faronics.com/zh-hans/ 302
+    - ^https?://(?:www\.)?chemdraw\.com\.cn/ http://www.cambridgesoft.com/ 302
+    - ^https?://(?:www\.)?codesoftchina\.com/ https://www.teklynx.com/ 302
+    - ^https?://(?:www\.)?coreldrawchina\.com/ https://www.coreldraw.com/cn/ 302
+    - ^https?://(?:www\.)?crossoverchina\.com/ https://www.codeweavers.com/ 302
+    - ^https?://(?:www\.)?easyrecoverychina\.com/ https://www.ontrack.com/ 302
+    - ^https?://(?:www\.)?ediuschina\.com/ https://www.grassvalley.com/ 302
+    - ^https?://(?:www\.)?flstudiochina\.com/ https://www.image-line.com/flstudio/ 302
+    - ^https?://(?:www\.)?formysql\.com/ https://www.navicat.com.cn 302
+    - ^https?://(?:www\.)?guitarpro\.cc/ https://www.guitar-pro.com/ 302
+    - ^https?://(?:www\.)?huishenghuiying\.com\.cn/ https://www.corel.com/cn/ 302
+    - ^https?://(?:www\.)?iconworkshop\.cn/ https://www.axialis.com/iconworkshop/ 302
+    - ^https?://(?:www\.)?imindmap\.cc/ https://imindmap.com/zh-cn/ 302
+    - ^https?://(?:www\.)?jihehuaban\.com\.cn/ https://sketch.io/ 302
+    - ^https?://(?:www\.)?keyshot\.cc/ https://www.keyshot.com/ 302
+    - ^https?://(?:www\.)?mathtype\.cn/ http://www.dessci.com/en/products/mathtype/ 302
+    - ^https?://(?:www\.)?mindmanager\.cc/ https://www.mindjet.com/ 302
+    - ^https?://(?:www\.)?mindmapper\.cc/ https://mindmapper.com 302
+    - ^https?://(?:www\.)?mycleanmymac\.com/ https://macpaw.com/cleanmymac 302
+    - ^https?://(?:www\.)?nicelabel\.cc/ https://www.nicelabel.com/ 302
+    - ^https?://(?:www\.)?ntfsformac\.cc/ https://www.tuxera.com/products/tuxera-ntfs-for-mac-cn/ 302
+    - ^https?://(?:www\.)?ntfsformac\.cn/ https://www.paragon-software.com/ufsdhome/zh/ntfs-mac/ 302
+    - ^https?://(?:www\.)?overturechina\.com/ https://sonicscores.com/overture/ 302
+    - ^https?://(?:www\.)?passwordrecovery\.cn/ https://cn.elcomsoft.com/aopr.html 302
+    - ^https?://(?:www\.)?pdfexpert\.cc/ https://pdfexpert.com/zh 302
+    - ^https?://(?:www\.)?ultraiso\.net/ https://cn.ezbsystems.com/ultraiso/ 302
+    - ^https?://(?:www\.)?vegaschina\.cn/ https://www.vegas.com/ 302
+    - ^https?://(?:www\.)?xmindchina\.net/ https://www.xmind.cn/ 302
+    - ^https?://(?:www\.)?xshellcn\.com/ https://www.netsarang.com/products/xsh_overview.html 302
+    - ^https?://(?:www\.)?yuanchengxiezuo\.com/ https://www.teamviewer.com/zhcn/ 302
+    - ^https?://(?:www\.)?zbrushcn\.com/ http://pixologic.com/ 302
+    - ^https://aweme-eagle([a-zA-Z0-9.-]*)\.snssdk\.com/aweme/v2/ https://aweme-eagle$1.snssdk.com/aweme/v1/ 302
     - ^https?://app\.bilibili\.com/x/v\d/splash/ - reject
-    - ^https?://.+\.(musical|snssdk)\.(com|ly)/(api|motor)/ad/ - reject
-    - ^https?://.+\.snssdk\.com/motor/operation/activity/display/config/v\d/ - reject
-    - ^https?://api\.zhihu\.com/launch - reject
-    - ^https?://api\.zhihu\.com/real_time_launch - reject
-    - ^https?:\/\/(www.)?g\.cn https://www.google.com 302
-    - ^https?:\/\/(www.)?google\.cn https://www.google.com 302
+    - ^https?://[a-zA-Z0-9.-]+\.(?:musical|snssdk)\.(?:com|ly)/(?:api|motor)/ad/ - reject
+    - ^https?://[a-zA-Z0-9.-]+\.snssdk\.com/motor/operation/activity/display/config/v\d/ - reject
+    - ^https?://api\.zhihu\.com/(?:real_time_)?launch - reject
   mitm:
-    - g.cn
-    - www.google.cn
-    - api.zhihu.com
-    - app.bilibili.com
-    - snssdk.com
-    - sub.store
+    - 'g.cn'
+    - 'www.g.cn'
+    - 'google.cn'
+    - 'www.google.cn'
+    - 'abbyychina.com'
+    - 'www.abbyychina.com'
+    - 'bartender.cc'
+    - 'www.bartender.cc'
+    - 'betterzip.net'
+    - 'www.betterzip.net'
+    - 'beyondcompare.cc'
+    - 'www.beyondcompare.cc'
+    - 'bingdianhuanyuan.cn'
+    - 'www.bingdianhuanyuan.cn'
+    - 'chemdraw.com.cn'
+    - 'www.chemdraw.com.cn'
+    - 'codesoftchina.com'
+    - 'www.codesoftchina.com'
+    - 'coreldrawchina.com'
+    - 'www.coreldrawchina.com'
+    - 'crossoverchina.com'
+    - 'www.crossoverchina.com'
+    - 'easyrecoverychina.com'
+    - 'www.easyrecoverychina.com'
+    - 'ediuschina.com'
+    - 'www.ediuschina.com'
+    - 'flstudiochina.com'
+    - 'www.flstudiochina.com'
+    - 'formysql.com'
+    - 'www.formysql.com'
+    - 'guitarpro.cc'
+    - 'www.guitarpro.cc'
+    - 'huishenghuiying.com.cn'
+    - 'www.huishenghuiying.com.cn'
+    - 'iconworkshop.cn'
+    - 'www.iconworkshop.cn'
+    - 'imindmap.cc'
+    - 'www.imindmap.cc'
+    - 'jihehuaban.com.cn'
+    - 'www.jihehuaban.com.cn'
+    - 'keyshot.cc'
+    - 'www.keyshot.cc'
+    - 'mathtype.cn'
+    - 'www.mathtype.cn'
+    - 'mindmanager.cc'
+    - 'www.mindmanager.cc'
+    - 'mindmapper.cc'
+    - 'www.mindmapper.cc'
+    - 'mycleanmymac.com'
+    - 'www.mycleanmymac.com'
+    - 'nicelabel.cc'
+    - 'www.nicelabel.cc'
+    - 'ntfsformac.cc'
+    - 'www.ntfsformac.cc'
+    - 'ntfsformac.cn'
+    - 'www.ntfsformac.cn'
+    - 'overturechina.com'
+    - 'www.overturechina.com'
+    - 'passwordrecovery.cn'
+    - 'www.passwordrecovery.cn'
+    - 'pdfexpert.cc'
+    - 'www.pdfexpert.cc'
+    - 'ultraiso.net'
+    - 'www.ultraiso.net'
+    - 'vegaschina.cn'
+    - 'www.vegaschina.cn'
+    - 'xmindchina.net'
+    - 'www.xmindchina.net'
+    - 'xshellcn.com'
+    - 'www.xshellcn.com'
+    - 'yuanchengxiezuo.com'
+    - 'www.yuanchengxiezuo.com'
+    - 'zbrushcn.com'
+    - 'www.zbrushcn.com'
+    - 'app.bilibili.com'
+    - 'api.zhihu.com'
+    - '*.snssdk.com'
+    - '*.snssdk.ly'
+    - '*.musical.com'
+    - '*.musical.ly'
+    - 'snssdk.com'
+    - 'sub.store'
