@@ -389,7 +389,9 @@ rules:
   - GEOSITE,category-cryptocurrency,ASIA
   - RULE-SET,gfw,PROXY,no-resolve
   - RULE-SET,proxy,PROXY
-  - GEOIP,GB,EURO,no-resolve
+  - GEOIP,DE,DE,no-resolve
+  - GEOIP,NL,NL,no-resolve
+  - GEOIP,GB,UK,no-resolve
   - GEOIP,FR,EURO,no-resolve
   - GEOIP,JP,JP,no-resolve
   - MATCH,DIRECT
