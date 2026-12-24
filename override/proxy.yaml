@@ -199,6 +199,13 @@ proxy-groups:
     include-all: true
     filter: "(?i)荷兰|荷蘭|\U0001F1F3\U0001F1F1|Netherlands|Nederland|Holland|阿姆斯特丹|Amsterdam|鹿特丹|Rotterdam|海牙|The.?Hague|(?:^|[^a-z])(?:NL|NLD|AMS|RTM)(?:[^a-z]|$)"
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Netherlands.png
+  - name: FR
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: "(?i)法国|法國|\U0001F1EB\U0001F1F7|France|巴黎|Paris|马赛|馬賽|Marseille|里昂|Lyon|斯特拉斯堡|Strasbourg|波尔多|波爾多|Bordeaux|(?:^|[^a-z])(?:FR|CDG|MRS|LYS)(?:[^a-z]|$)"
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/France.png
   - name: OC
     type: url-test
     tolerance: 5
@@ -392,7 +399,7 @@ rules:
   - GEOIP,DE,DE,no-resolve
   - GEOIP,NL,NL,no-resolve
   - GEOIP,GB,UK,no-resolve
-  - GEOIP,FR,EURO,no-resolve
+  - GEOIP,FR,FR,no-resolve
   - GEOIP,JP,JP,no-resolve
   - MATCH,DIRECT
 http:
