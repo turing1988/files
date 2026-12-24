@@ -352,7 +352,6 @@ rule-providers:
     behavior: classical
     url: https://direct.sleepstars.de/geosite/gfw
 rules:
-  - DOMAIN-SUFFIX,o2.de,UK
   - DOMAIN,epdg.epc.mnc007.mcc262.pub.3gppnetwork.org,DE
   - DOMAIN,epdg.epc.mnc003.mcc262.pub.3gppnetwork.org,DE
   - DOMAIN,sub.store,PROXY
