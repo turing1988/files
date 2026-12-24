@@ -185,6 +185,20 @@ proxy-groups:
     include-all: true
     filter: (?i)英国|(?:^|[^a-z])(?:UK|GB)(?:[^a-z]|$)|土耳|Turkey|阿根|Argentina|德国|荷兰|俄罗斯|保加利亚|巴黎|西班牙|法兰克福|意大利|瑞士|瑞典|比利时|法国|France|Paris|United.?Kingdom|Great.?Britain|Germany|Netherlands|Russia|Bulgaria|Spain|Frankfurt|Italy|Switzerland|Sweden|Belgium
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png
+  - name: DE
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: "(?i)德国|德國|\U0001F1E9\U0001F1EA|Germany|Deutschland|法兰克福|法蘭克福|Frankfurt|柏林|Berlin|慕尼黑|Munich|München|杜塞尔多夫|杜塞爾多夫|Düsseldorf|Dusseldorf|汉堡|漢堡|Hamburg|(?:^|[^a-z])(?:DE|DEU|MUC|BER)(?:[^a-z]|$)"
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Germany.png
+  - name: NL
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: "(?i)荷兰|荷蘭|\U0001F1F3\U0001F1F1|Netherlands|Nederland|Holland|阿姆斯特丹|Amsterdam|鹿特丹|Rotterdam|海牙|The.?Hague|(?:^|[^a-z])(?:NL|NLD|AMS|RTM)(?:[^a-z]|$)"
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Netherlands.png
   - name: OC
     type: url-test
     tolerance: 5
