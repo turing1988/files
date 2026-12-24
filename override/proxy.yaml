@@ -356,7 +356,6 @@ rules:
   - DOMAIN,epdg.epc.mnc003.mcc262.pub.3gppnetwork.org,DE
   - DOMAIN,sub.store,PROXY
   - DOMAIN,sub-store.vercel.app,PROXY
-  - DOMAIN-SUFFIX,vercel.app,DIRECT
   - DOMAIN-SUFFIX,ai.meta.com,SGP
   - DOMAIN-SUFFIX,aidemos.meta.com,SGP
   - DOMAIN-SUFFIX,metaaivm.com,SGP
