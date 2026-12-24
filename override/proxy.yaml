@@ -361,9 +361,6 @@ rules:
   - DOMAIN-SUFFIX,aidemos.meta.com,SGP
   - DOMAIN-SUFFIX,metaaivm.com,SGP
   - DOMAIN-SUFFIX,recaptcha.net,SGP
-  - DOMAIN-SUFFIX,famelack.com,PROXY
-  - DOMAIN-SUFFIX,clash.md,PROXY
-  - DOMAIN-SUFFIX,sadvac.908970.xyz,PROXY
   - DOMAIN-SUFFIX,mywebcamroom.com,REJECT
   - DOMAIN-SUFFIX,xhamster.com,KR
   - RULE-SET,appleflow-siri-direct,DIRECT
