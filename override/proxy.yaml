@@ -240,16 +240,6 @@ rule-providers:
     format: text
     behavior: classical
     url: https://raw.githubusercontent.com/Semporia/TikTok-Unlock/master/Surge/TikTok.list
-  appleflow-siri-direct:
-    type: http
-    behavior: classical
-    interval: 86400
-    url: https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/clash/Siri-Direct.yaml
-  appleflow-pcc:
-    type: http
-    behavior: classical
-    interval: 86400
-    url: https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/clash/Apple-PCC.yaml
   my_direct:
     type: http
     interval: 21600
@@ -352,24 +342,19 @@ rule-providers:
     behavior: classical
     url: https://direct.sleepstars.de/geosite/gfw
 rules:
+  - DOMAIN-SUFFIX,sub.xream.eu.org,PROXY
+  - DOMAIN-SUFFIX,roamsonar.com,PROXY
   - DOMAIN,epdg.epc.mnc007.mcc262.pub.3gppnetwork.org,DE
   - DOMAIN,epdg.epc.mnc003.mcc262.pub.3gppnetwork.org,DE
-  - DOMAIN,sub.store,PROXY
-  - DOMAIN,sub-store.vercel.app,PROXY
-  - DOMAIN-SUFFIX,ai.meta.com,SGP
-  - DOMAIN-SUFFIX,aidemos.meta.com,SGP
-  - DOMAIN-SUFFIX,metaaivm.com,SGP
-  - DOMAIN-SUFFIX,recaptcha.net,SGP
+  - DOMAIN,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org,UK
   - DOMAIN-SUFFIX,mywebcamroom.com,REJECT
   - DOMAIN-SUFFIX,xhamster.com,KR
-  - RULE-SET,appleflow-siri-direct,DIRECT
   - RULE-SET,private,DIRECT
   - RULE-SET,my_direct,DIRECT
   - RULE-SET,ads,REJECT
   - RULE-SET,twitter,SGP
   - RULE-SET,jp,JP
   - RULE-SET,usa,USA
-  - RULE-SET,appleflow-pcc,USA
   - RULE-SET,euro,EURO
   - RULE-SET,asia,ASIA
   - RULE-SET,hkg,HKG
@@ -377,7 +362,7 @@ rules:
   - RULE-SET,tiktok,USA
   - GEOSITE,okx,HKG
   - GEOSITE,bybit,TW
-  - GEOSITE,openai,SGP
+  - GEOSITE,openai,USA
   - GEOSITE,kraken,USA
   - GEOSITE,binance,JP
   - GEOSITE,discord,JP
@@ -385,13 +370,13 @@ rules:
   - RULE-SET,broker,HKG
   - RULE-SET,telegram,JP
   - RULE-SET,spotify,SGP
-  - RULE-SET,google,SGP
-  - RULE-SET,youtube,SGP
+  - RULE-SET,google,USA
+  - RULE-SET,youtube,USA
   - RULE-SET,netflix,USA
-  - GEOSITE,category-ai-!cn,SGP
+  - GEOSITE,category-ai-!cn,USA
   - GEOSITE,category-porn,JP
   - GEOSITE,category-cryptocurrency,ASIA
-  - RULE-SET,gfw,PROXY,no-resolve
+  - RULE-SET,gfw,PROXY
   - RULE-SET,proxy,PROXY
   - GEOIP,DE,DE,no-resolve
   - GEOIP,NL,NL,no-resolve
