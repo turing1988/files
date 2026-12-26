@@ -240,6 +240,16 @@ rule-providers:
     format: text
     behavior: classical
     url: https://raw.githubusercontent.com/Semporia/TikTok-Unlock/master/Surge/TikTok.list
+  appleflow-siri-direct:
+    type: http
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/clash/Siri-Direct.yaml
+  appleflow-pcc:
+    type: http
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/clash/Apple-PCC.yaml
   my_direct:
     type: http
     interval: 21600
@@ -349,12 +359,14 @@ rules:
   - DOMAIN,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org,UK
   - DOMAIN-SUFFIX,mywebcamroom.com,REJECT
   - DOMAIN-SUFFIX,xhamster.com,KR
+  - RULE-SET,appleflow-siri-direct,DIRECT
   - RULE-SET,private,DIRECT
   - RULE-SET,my_direct,DIRECT
   - RULE-SET,ads,REJECT
   - RULE-SET,twitter,SGP
   - RULE-SET,jp,JP
   - RULE-SET,usa,USA
+  - RULE-SET,appleflow-pcc,USA
   - RULE-SET,euro,EURO
   - RULE-SET,asia,ASIA
   - RULE-SET,hkg,HKG
