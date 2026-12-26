@@ -1,0 +1,32 @@
+#!name=Apple Intelligence 与 PCC 分流
+#!desc=将 Apple 智能、PCC、ChatGPT 扩展中继及相关服务交给指定策略。包含地区检测和 iCloud 专用代理域名，可能影响地图及其他 iCloud 服务。
+#!category=网络分流
+#!arguments=policy:USA
+#!arguments-desc=填写当前配置中已有的策略组名称，默认使用 USA。请保留空格和表情符号。
+
+[Rule]
+# Apple 官方列出的 Private Cloud Compute 主机
+DOMAIN,apple-relay.cloudflare.com,{{{policy}}}
+DOMAIN,apple-relay.fastly-edge.com,{{{policy}}}
+DOMAIN,cp4.cloudflare.com,{{{policy}}}
+
+# Apple 智能扩展及中继别名
+DOMAIN,apple-relay.apple.com,{{{policy}}}
+DOMAIN,apple-relay.mask.apple-dns.net,{{{policy}}}
+
+# 在线 Siri AI 和其他中继候选域名
+DOMAIN,api-siri-prod.apple.com,{{{policy}}}
+DOMAIN,apple-carry-relay.cloudflare.com,{{{policy}}}
+DOMAIN,apple-relay.akamaized.net,{{{policy}}}
+
+# 地区检测及相关服务
+DOMAIN,gspe1-ssl.ls.apple.com,{{{policy}}}
+DOMAIN-SUFFIX,issuer.apple.com,{{{policy}}}
+DOMAIN-SUFFIX,ropes.apple.com,{{{policy}}}
+DOMAIN-SUFFIX,smp-device-content.apple.com,{{{policy}}}
+
+# iCloud 专用代理相关服务
+DOMAIN,mask-api.icloud.com,{{{policy}}}
+DOMAIN,mask-api.fe2.apple-dns.net,{{{policy}}}
+DOMAIN,mask.icloud.com,{{{policy}}}
+DOMAIN,mask-h2.icloud.com,{{{policy}}}
