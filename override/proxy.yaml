@@ -140,7 +140,7 @@ proxy-groups:
     tolerance: 5
     lazy: true
     include-all: true
-    filter: (?i)美国|(?:^|[^a-z])USA?(?:[^a-z]|$)|United.?States|加拿大|Canada|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
+    filter: (?i)美国|(?:^|[^a-z])USA?(?:[^a-z]|$)|United.?States|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
   - name: UK
     type: url-test
