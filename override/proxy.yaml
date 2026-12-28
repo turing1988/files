@@ -135,20 +135,6 @@ proxy-groups:
     include-all: true
     filter: (?i)香港|HK|Hong.?Kong
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hong_Kong.png
-  - name: USA
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)美国|(?:^|[^a-z])USA?(?:[^a-z]|$)|United.?States|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
-  - name: UK
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: "(?i)英国|英國|\U0001F1EC\U0001F1E7|United.?Kingdom|Great.?Britain|伦敦|倫敦|London|曼彻斯特|Manchester|(?:^|[^a-z])(?:UK|GB)(?:[^a-z]|$)"
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Kingdom.png
   - name: SGP
     type: url-test
     tolerance: 5
@@ -157,13 +143,6 @@ proxy-groups:
     filter: (?i)新加坡|Singapore|SGP|狮城
     exclude-filter: (?i)feiniao$
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Singapore.png
-  - name: TW
-    type: url-test
-    tolerance: 3
-    lazy: true
-    include-all: true
-    filter: (?i)台湾|TW|Tai.?Wan
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png
   - name: JP
     type: url-test
     tolerance: 5
@@ -178,13 +157,27 @@ proxy-groups:
     icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Korea.png
     include-all: true
     filter: (?i)韩国|首尔|Seoul|Korea|\bKR\b
-  - name: EURO
+  - name: TW
+    type: url-test
+    tolerance: 3
+    lazy: true
+    include-all: true
+    filter: (?i)台湾|TW|Tai.?Wan
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png
+  - name: USA
     type: url-test
     tolerance: 5
     lazy: true
     include-all: true
-    filter: (?i)英国|(?:^|[^a-z])(?:UK|GB)(?:[^a-z]|$)|土耳|Turkey|阿根|Argentina|德国|荷兰|俄罗斯|保加利亚|巴黎|西班牙|法兰克福|意大利|瑞士|瑞典|比利时|法国|France|Paris|United.?Kingdom|Great.?Britain|Germany|Netherlands|Russia|Bulgaria|Spain|Frankfurt|Italy|Switzerland|Sweden|Belgium
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png
+    filter: (?i)美国|(?:^|[^a-z])USA?(?:[^a-z]|$)|United.?States|拉斯维加斯|洛杉矶|硅谷|达拉斯|佛州
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png
+  - name: UK
+    type: url-test
+    tolerance: 5
+    lazy: true
+    include-all: true
+    filter: "(?i)英国|英國|\U0001F1EC\U0001F1E7|United.?Kingdom|Great.?Britain|伦敦|倫敦|London|曼彻斯特|Manchester|(?:^|[^a-z])(?:UK|GB)(?:[^a-z]|$)"
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Kingdom.png
   - name: DE
     type: url-test
     tolerance: 5
@@ -192,13 +185,13 @@ proxy-groups:
     include-all: true
     filter: "(?i)德国|德國|\U0001F1E9\U0001F1EA|Germany|Deutschland|法兰克福|法蘭克福|Frankfurt|柏林|Berlin|慕尼黑|Munich|München|杜塞尔多夫|杜塞爾多夫|Düsseldorf|Dusseldorf|汉堡|漢堡|Hamburg|(?:^|[^a-z])(?:DE|DEU|MUC|BER)(?:[^a-z]|$)"
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Germany.png
-  - name: NL
+  - name: EURO
     type: url-test
     tolerance: 5
     lazy: true
     include-all: true
-    filter: "(?i)荷兰|荷蘭|\U0001F1F3\U0001F1F1|Netherlands|Nederland|Holland|阿姆斯特丹|Amsterdam|鹿特丹|Rotterdam|海牙|The.?Hague|(?:^|[^a-z])(?:NL|NLD|AMS|RTM)(?:[^a-z]|$)"
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Netherlands.png
+    filter: (?i)英国|(?:^|[^a-z])(?:UK|GB)(?:[^a-z]|$)|土耳|Turkey|阿根|Argentina|德国|荷兰|俄罗斯|保加利亚|巴黎|西班牙|法兰克福|意大利|瑞士|瑞典|比利时|法国|France|Paris|United.?Kingdom|Great.?Britain|Germany|Netherlands|Russia|Bulgaria|Spain|Frankfurt|Italy|Switzerland|Sweden|Belgium
+    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png
   - name: FR
     type: url-test
     tolerance: 5
@@ -206,27 +199,6 @@ proxy-groups:
     include-all: true
     filter: "(?i)法国|法國|\U0001F1EB\U0001F1F7|France|巴黎|Paris|马赛|馬賽|Marseille|里昂|Lyon|斯特拉斯堡|Strasbourg|波尔多|波爾多|Bordeaux|(?:^|[^a-z])(?:FR|CDG|MRS|LYS)(?:[^a-z]|$)"
     icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/France.png
-  - name: OC
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)新西兰|澳大利亚|澳洲
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Australia.png
-  - name: AFR
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)尼日利亚
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Central_African_Republic.png
-  - name: NZ
-    type: url-test
-    tolerance: 5
-    lazy: true
-    include-all: true
-    filter: (?i)新西兰|New.*Zealand
-    icon: https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/New_Zealand.png
 rule-providers:
   jp:
     type: http
@@ -352,6 +324,9 @@ rule-providers:
     behavior: classical
     url: https://direct.sleepstars.de/geosite/gfw
 rules:
+  - DOMAIN-SUFFIX,transfergo.com,UK
+  - DOMAIN-SUFFIX,mytelco.io,DE
+  - DOMAIN-KEYWORD,gspe1-ssl.ls.apple.com,USA
   - DOMAIN-SUFFIX,sub.xream.eu.org,PROXY
   - DOMAIN-SUFFIX,roamsonar.com,PROXY
   - DOMAIN,epdg.epc.mnc007.mcc262.pub.3gppnetwork.org,DE
@@ -363,7 +338,7 @@ rules:
   - RULE-SET,private,DIRECT
   - RULE-SET,my_direct,DIRECT
   - RULE-SET,ads,REJECT
-  - RULE-SET,twitter,SGP
+  - RULE-SET,twitter,JP
   - RULE-SET,jp,JP
   - RULE-SET,usa,USA
   - RULE-SET,appleflow-pcc,USA
@@ -371,27 +346,26 @@ rules:
   - RULE-SET,asia,ASIA
   - RULE-SET,hkg,HKG
   - RULE-SET,my_proxy,PROXY
-  - RULE-SET,tiktok,USA
   - GEOSITE,okx,HKG
   - GEOSITE,bybit,TW
-  - GEOSITE,openai,USA
   - GEOSITE,kraken,USA
   - GEOSITE,binance,JP
   - GEOSITE,discord,JP
   - GEOSITE,github,HKG
   - RULE-SET,broker,HKG
+  - RULE-SET,tiktok,USA
+  - RULE-SET,netflix,USA
   - RULE-SET,telegram,JP
   - RULE-SET,spotify,SGP
-  - RULE-SET,google,USA
-  - RULE-SET,youtube,USA
-  - RULE-SET,netflix,USA
-  - GEOSITE,category-ai-!cn,USA
+  - GEOSITE,openai,JP
+  - RULE-SET,google,JP
+  - RULE-SET,youtube,JP
+  - GEOSITE,category-ai-!cn,JP
   - GEOSITE,category-porn,JP
   - GEOSITE,category-cryptocurrency,ASIA
   - RULE-SET,gfw,PROXY
   - RULE-SET,proxy,PROXY
   - GEOIP,DE,DE,no-resolve
-  - GEOIP,NL,NL,no-resolve
   - GEOIP,GB,UK,no-resolve
   - GEOIP,FR,FR,no-resolve
   - GEOIP,JP,JP,no-resolve
