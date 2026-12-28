@@ -326,7 +326,7 @@ rule-providers:
 rules:
   - DOMAIN-SUFFIX,transfergo.com,UK
   - DOMAIN-SUFFIX,mytelco.io,DE
-  - DOMAIN-KEYWORD,gspe1-ssl.ls.apple.com,USA
+  - DOMAIN-KEYWORD,gspe1-ssl.ls.apple.com,JP
   - DOMAIN-SUFFIX,sub.xream.eu.org,PROXY
   - DOMAIN-SUFFIX,roamsonar.com,PROXY
   - DOMAIN,epdg.epc.mnc007.mcc262.pub.3gppnetwork.org,DE
@@ -341,7 +341,7 @@ rules:
   - RULE-SET,twitter,JP
   - RULE-SET,jp,JP
   - RULE-SET,usa,USA
-  - RULE-SET,appleflow-pcc,USA
+  - RULE-SET,appleflow-pcc,JP
   - RULE-SET,euro,EURO
   - RULE-SET,asia,ASIA
   - RULE-SET,hkg,HKG
