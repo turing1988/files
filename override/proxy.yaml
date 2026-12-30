@@ -27,7 +27,7 @@ dns:
   nameserver-policy:
     '+.baidu.com': 180.76.76.76
     '+.baidu-int.com': 10.21.155.22
-    '+.sadvac.908970.xyz': "https://dns.cloudflare.com/dns-query"
+    '+.sadvac.908970.xyz': "1.1.1.1"
     '+.skyvpn.bond': "https://dns.cloudflare.com/dns-query"
     "+.haitunt.org": "https://dns.cloudflare.com/dns-query"
     "+.google.com": "https://dns.cloudflare.com/dns-query"
